@@ -1,3 +1,12 @@
-# ACC — carte de robustesse
-Projet tutoré M2 : quelles conclusions sur les profils d'IgE tiennent quand on change la représentation des zéros, le traitement des puces et celui des manquants.
-Les données brutes ne sont pas dans le dépôt (data/raw/, ignoré). Leur empreinte est dans data/CHECKSUMS.txt.
+# ACC — nettoyage des données
+
+Placer `acc_data.csv` dans `data/raw/`, puis exécuter :
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python python/nettoyage_acc.py
+```
+
+Les tables produites dans `data/processed/` et les données brutes ne sont pas versionnées. Le script vérifie l'empreinte du fichier brut et fournit une fonction `charger()` pour relire les tables avec leurs types.

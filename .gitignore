@@ -1,9 +1,5 @@
 data/raw/
-.Rproj.user/
-.Rhistory
-.RData
+data/processed/
+.venv/
+__pycache__/
 .DS_Store
-
-BRIEF.md
-DECISIONS.md
-SPEC.md
